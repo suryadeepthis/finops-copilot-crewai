@@ -1,0 +1,19 @@
+analyze_anomaly:
+  description: |
+    Analyze anomaly and return compact JSON.
+    Anomaly:
+    ----
+    {anomaly_text}
+    Recent Costs:
+    ----
+    {cost_snippet}
+  expected_output: Compact JSON
+  output_json: true
+propose_fix:
+  description: |
+    Use 'data/policies' runbooks to draft a safe plan with rollback.
+  expected_output: Markdown action plan
+finalize_summary:
+  description: |
+    Review plan with PolicyGuard tool and output Markdown + JSON payload.
+  expected_output: Markdown + JSON

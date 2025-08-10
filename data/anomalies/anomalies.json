@@ -1,0 +1,14 @@
+[
+  {
+    "id": 2001,
+    "title": "BigQuery on-demand up 240%",
+    "text": "Costs rose from $320 to $1,090/day.",
+    "cost_snippet": "2025-08-09 BigQuery Query (OnDemand) $620\n2025-08-10 BigQuery Query (OnDemand) $1,090\n"
+  },
+  {
+    "id": 2002,
+    "title": "S3 requests 5x",
+    "text": "Spike after lifecycle change.",
+    "cost_snippet": "2025-08-09 S3 Requests (PUT) $45\n2025-08-10 S3 Requests (PUT) $230\n"
+  }
+]
